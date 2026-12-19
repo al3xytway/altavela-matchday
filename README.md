@@ -13,12 +13,6 @@ Simula la terza giornata della Riviera League, un campionato di otto squadre inv
 
 Le partite complete assegnano tre punti per la vittoria e uno per il pareggio. A parità di punti la demo confronta differenza reti, gol segnati e infine nome in ordine alfabetico.
 
-## Esecuzione locale
-
-Apri `index.html` in un browser recente oppure avvia `python3 -m http.server 8000` dalla radice del progetto e visita `http://localhost:8000`. La demo è statica, non richiede una compilazione e non invia i punteggi a un server. Ricaricando la pagina si riparte dall’esempio.
-
 ## Risorse
 
 L’immagine del campo è stata generata con IA. Le licenze dei caratteri Barlow Condensed e DM Sans sono incluse in [FONT-LICENSES.txt](./FONT-LICENSES.txt).
-
-[Sito del progetto](https://altavela-matchday.al3xytway.chatgpt.site/)
