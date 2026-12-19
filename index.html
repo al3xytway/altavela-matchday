@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5ef">
+  <meta name="description" content="Simula una giornata di campionato. Cambia i gol, controlla il criterio di spareggio e confronta tre grafiche per la tua lega.">
+  <title>Matchday · Simulatore di campionato | Altavela Studio</title>
+  <link rel="icon" href="./icona.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./matchday.css">
+  <script defer src="./matchday.js"></script>
+</head>
+<body>
+<header class="wrap head"><div class="logo"><span class="emblem"><svg viewBox="0 0 36 32" fill="currentColor" aria-hidden="true"><path d="M0 29 11 3h6L6 29zm10 0L21 3h6L16 29zm10 0L31 3h5L26 29z"/></svg></span><span class="wordmark">MATCHDAY</span><span class="author">Altavela Studio</span></div>
+<nav class="row"><a href="#guida">Come funziona</a><a href="#games" class="btn primary">Prova la demo</a></nav>
+</header>
+<main>
+<section class="hero wrap" aria-label="Dimostrazione interattiva">
+ <div class="left">
+  <div class="brow eyebrow"><i></i> Per chi organizza tornei</div>
+  <h1>Tu metti i gol.<br><em>Noi i punti.</em></h1>
+  <p class="lead">Cambia i risultati della Riviera League e guarda come si aggiornano la classifica e le grafiche della giornata.</p>
+  <div class="demo">
+   <div class="split"><strong>Prova a cambiare un risultato</strong><button class="plain" id="reset"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></svg> Ripristina</button></div>
+   <div class="small">Riviera League · Esempio alla 3ª giornata</div>
+   <div id="games"></div>
+   <div class="split colors"><span class="brow">Colore</span><div class="tones" id="tones" role="group" aria-label="Colore della grafica"></div></div>
+   <div class="small" role="status" id="summary"></div>
+  </div>
+ </div>
+ <div class="stage">
+  <div class="frame">
+   <div id="kinds" class="switch" role="group" aria-label="Scegli una grafica"></div>
+   <canvas width="1080" height="1350" id="poster" role="img"></canvas>
+   <p class="cap" id="cap"></p>
+  </div>
+ </div>
+</section>
+<section class="offer wrap" id="guida" aria-labelledby="titolo-guida">
+  <div class="blurb">
+    <div class="brow">La prova del sorpasso</div>
+    <h2 id="titolo-guida">Chi va<br>in testa?</h2>
+    <p>Porto Blu parte con nove punti. Cambia il 2–0 contro Aurora in un 2–6 e osserva la prima riga della classifica.</p>
+    <button class="lime" id="scenario">Prova il 2–6</button>
+    <p class="minor">La prova riparte dai risultati di esempio.</p>
+  </div>
+  <div class="features">
+    <section><h3>Come si calcolano i punti?</h3><p>Una vittoria vale tre punti, un pareggio uno. I dati delle prime due giornate sono già inseriti. Puoi cambiare i gol della terza giornata, da 0 a 99 per squadra.</p></section>
+    <section><h3>Cosa succede a pari punti?</h3><p>Si confrontano la differenza reti e poi i gol fatti. In caso di ulteriore parità la demo ordina le squadre alfabeticamente.</p></section>
+    <section><h3>Partita rinviata?</h3><p>Svuota i campi del risultato per escluderla dal calcolo. Per un pareggio senza gol, scrivi zero in entrambi i campi.</p></section>
+  </div>
+</section>
+</main>
+<footer class="wrap split small"><span>Altavela Studio · Dati di fantasia</span><a href="https://altavela-matchday.al3xytway.chatgpt.site/" rel="noopener noreferrer">Sito del progetto</a></footer>
+<img id="photo" hidden alt="" src="./campo.jpg">
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
